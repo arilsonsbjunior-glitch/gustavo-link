@@ -193,5 +193,16 @@ a{color:#F4F1EA;text-decoration:none}a:hover{color:#FFFFFF}
   window.addEventListener('resize',medir);
 })();
 </script>
+<script>
+(function(){
+  var claro='#F7F5F0', escuro='#0E0E0E', atual='';
+  function cor(){
+    var c = window.scrollY < 200 ? claro : escuro;
+    if(c!==atual){ document.documentElement.style.background=c; document.body.style.background=c; atual=c; }
+  }
+  window.addEventListener('scroll',cor,{passive:true});
+  cor();
+})();
+</script>
 </body>
 </html>
